@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Librería MAMBO</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="dist/css/Style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark mambo-nav">
+    <div class="container-fluid px-3">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="dist/assets/5a2e0450b81749410cbad3e817ef983c.jpg" alt="Logo Mambo" class="nav-logo" />
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-2">
+          <li class="nav-item">
+            <a class="nav-link nav-pill" href="../front/index.html">Nosotros</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-pill active-pill" href="../front/dist/Pagina/Segunda_Pagina.html">Libros</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-pill" href="#">Registrate</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section d-flex flex-column align-items-center justify-content-center text-center">
+    <div class="hero-title-box mb-3">
+      <h1 class="hero-title">Libreria<br>MAMBO</h1>
+    </div>
+    <div class="hero-logo-circle">
+      <img src="dist/assets/5a2e0450b81749410cbad3e817ef983c.jpg" alt="Biblioteca Logo" class="hero-logo-img" />
+    </div>
+  </header>
+
+  <section class="best-books-section py-4">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Nuestros 3 mejores libros</h2>
+      <div class="row g-3 justify-content-center" id="booksRow">
+      </div>
+    </div>
+  </section>
+
+  <section class="info-section py-4">
+    <div class="container">
+      <div class="row g-3 align-items-stretch">
+
+        <div class="col-12 col-md-5">
+          <div class="info-card h-100 p-3">
+            <p class="info-text">
+              Siempre disponibles en<br>nuestra página web.
+            </p>
+            <p class="info-text">
+              Cualquier error manda correo
+              electrónico al
+              <a href="mailto:facuprieto2019@gmail.com" class="info-link">
+                facuprieto2019@gmail.com
+              </a>
+            </p>
+            <button class="btn btn-contact mt-2" id="contactBtn">Contáctanos</button>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-7">
+          <div class="team-card h-100 p-3">
+            <p class="team-label mb-2">Conoce a nuestro equipo</p>
+            <div class="row g-2" id="teamRow">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="mambo-footer text-center py-3">
+    <p class="footer-text mb-0">Mambo Library | Privacy policy</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="dist/js/Java.js"></script>
+</body>
+</html>

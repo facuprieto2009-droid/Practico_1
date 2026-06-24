@@ -1,0 +1,272 @@
+:root {
+  --brown-dark:   #2b1a0e;
+  --brown-mid:    #5c3317;
+  --brown-light:  #8b5c2a;
+  --beige:        #d9c9a8;
+  --beige-light:  #ede4d0;
+  --grey-bg:      #c8c8c8;
+  --grey-card:    #b0b0b0;
+  --white:        #ffffff;
+  --text-dark:    #1a1a1a;
+  --accent:       #7a5230;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  background-color: var(--grey-bg);
+  color: var(--text-dark);
+}
+
+.mambo-nav {
+  background-color: var(--brown-dark);
+  padding: 0.5rem 1rem;
+  position: relative;
+  z-index: 10;
+}
+
+.nav-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 2px solid var(--beige);
+  background: var(--brown-mid);
+  padding: 2px;
+}
+
+.nav-pill {
+  color: var(--beige) !important;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.3rem 0.9rem !important;
+  border-radius: 20px;
+  border: 1.5px solid transparent;
+  transition: all 0.2s;
+}
+
+.nav-pill:hover {
+  border-color: var(--beige);
+  background: rgba(255,255,255,0.08);
+}
+
+.active-pill {
+  border-color: var(--beige) !important;
+  background: rgba(255,255,255,0.12) !important;
+}
+
+.hero-section {
+  background-image: url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900&q=80');
+  background-size: cover;
+  background-position: center top;
+  min-height: 300px;
+  position: relative;
+  padding: 2.5rem 1rem 3rem;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 10, 0, 0.45);
+}
+
+.hero-title-box {
+  position: relative;
+  z-index: 1;
+  background: rgba(210, 190, 155, 0.82);
+  border: 2px solid var(--beige);
+  border-radius: 6px;
+  padding: 0.5rem 2.5rem;
+  backdrop-filter: blur(2px);
+}
+
+.hero-title {
+  font-family: 'Cinzel', serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--brown-dark);
+  margin: 0;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.hero-logo-circle {
+  position: relative;
+  z-index: 1;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--beige-light);
+  border: 3px solid var(--brown-mid);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.hero-logo-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.hero-logo-circle::after {
+  content: 'BIBLIOTECA';
+  position: absolute;
+  bottom: 8px;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--brown-dark);
+  text-align: center;
+  width: 100%;
+}
+
+.best-books-section {
+  background-color: var(--grey-bg);
+}
+
+.section-title {
+  font-family: 'Cinzel', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--brown-dark);
+  letter-spacing: 0.02em;
+}
+
+.book-card {
+  background: var(--grey-card);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.1);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+}
+
+.book-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+  background: #d0c8b8;
+}
+
+.book-card-body {
+  padding: 0.5rem 0.6rem 0.6rem;
+}
+
+.book-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--brown-dark);
+  margin: 0 0 0.15rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.book-author {
+  font-size: 0.65rem;
+  color: #555;
+  margin: 0;
+}
+
+.info-section {
+  background-color: var(--grey-bg);
+}
+
+.info-card {
+  background: var(--grey-card);
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.info-text {
+  font-size: 0.82rem;
+  color: var(--text-dark);
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.info-link {
+  color: var(--brown-mid);
+  font-weight: 700;
+  word-break: break-all;
+}
+
+.btn-contact {
+  background-color: var(--grey-bg);
+  border: 1.5px solid var(--brown-light);
+  color: var(--brown-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 1.1rem;
+  border-radius: 5px;
+  transition: all 0.2s;
+}
+
+.btn-contact:hover {
+  background-color: var(--brown-light);
+  color: var(--white);
+}
+
+.team-card {
+  background: var(--grey-card);
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.team-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--brown-dark);
+  text-align: center;
+}
+
+.team-photo {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 2px solid rgba(255,255,255,0.5);
+}
+
+.team-member-name {
+  font-size: 0.65rem;
+  text-align: center;
+  color: var(--brown-dark);
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+
+.mambo-footer {
+  background-color: var(--beige-light);
+  border-top: 2px solid var(--brown-light);
+}
+
+.footer-text {
+  font-family: 'Lato', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--brown-dark);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 575px) {
+  .hero-title { font-size: 1.3rem; }
+  .hero-logo-circle { width: 75px; height: 75px; }
+  .hero-logo-img { width: 65px; height: 65px; }
+}
